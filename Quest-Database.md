@@ -1,0 +1,1 @@
+Idea of this Quest database is to create crud operations functinality
